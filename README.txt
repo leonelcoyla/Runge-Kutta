@@ -1,0 +1,1 @@
+El método de Runge-Kutta de cuarto orden (RK4) es una técnica numérica utilizada para encontrar soluciones aproximadas de ecuaciones diferenciales ordinarias (EDO), especialmente en problemas de valor inicial. Es uno de los métodos más utilizados dentro del análisis numérico debido a su equilibrio entre precisión y eficiencia computacional.
